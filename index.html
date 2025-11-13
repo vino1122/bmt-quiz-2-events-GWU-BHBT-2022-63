@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechCon 2025 Event Schedule | Premier Tech Conference</title>
+    <meta name="description" content="Discover cutting-edge talks, workshops, and keynotes at TechCon 2025. Join industry leaders in AI, JavaScript, and emerging technologies.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#4a90e2">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>TechCon 2025 Event Schedule</h1>
+            <button id="dark-mode-toggle" class="dark-mode-btn" aria-label="Toggle dark mode">
+                🌙
+            </button>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="controls">
+            <input type="search" id="search-bar" placeholder="Search events..." aria-label="Search events">
+            
+            <div class="filter-buttons" id="filter-buttons">
+                <button class="filter-btn active" data-filter="All">All</button>
+                <button class="filter-btn" data-filter="Keynote">Keynote</button>
+                <button class="filter-btn" data-filter="Workshop">Workshop</button>
+                <button class="filter-btn" data-filter="Talk">Talk</button>
+                <button class="filter-btn" data-filter="Panel">Panel</button>
+                <button class="filter-btn" data-filter="Social">Social</button>
+            </div>
+        </div>
+
+        <section id="event-container"></section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 TechCon. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
